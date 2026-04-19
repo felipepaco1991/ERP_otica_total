@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: erp-api
+    runtime: java
+    rootDir: BackEnd
+    plan: free
+    buildCommand: chmod +x ./mvnw && ./mvnw clean package -DskipTests
+    startCommand: java -jar target/erp-api-0.0.1-SNAPSHOT.jar
+    healthCheckPath: /tso/proximo-numero
+    envVars:
+      - key: JAVA_VERSION
+        value: 17
+      - key: SPRING_JPA_HIBERNATE_DDL_AUTO
+        value: update
+      - key: SPRING_JPA_SHOW_SQL
+        value: false
+      - key: SPRING_JPA_PROPERTIES_HIBERNATE_FORMAT_SQL
+        value: false

@@ -1,0 +1,445 @@
+﻿{
+    "exportedAt":  "2026-04-16T10:58:55.4113540-03:00",
+    "lojas":  [
+                  {
+                      "value":  [
+                                    {
+                                        "id":  4,
+                                        "cnpj":  "55.555.555/5555-54",
+                                        "cnae":  "005555555",
+                                        "ie":  "555552",
+                                        "razaoSocial":  "jean",
+                                        "nomeFantasia":  "aa",
+                                        "codIbge":  "5555555",
+                                        "regime":  "Simples Nacional",
+                                        "usuarioIds":  [
+                                                           21,
+                                                           22,
+                                                           23,
+                                                           24
+                                                       ],
+                                        "emailIds":  [
+
+                                                     ],
+                                        "telefoneIds":  [
+
+                                                        ],
+                                        "enderecoIds":  [
+                                                            1
+                                                        ],
+                                        "fornecedorIds":  [
+                                                              4,
+                                                              5,
+                                                              7
+                                                          ]
+                                    },
+                                    {
+                                        "id":  6,
+                                        "cnpj":  "11.111.111/1111-11",
+                                        "cnae":  "111111111",
+                                        "ie":  "1111",
+                                        "razaoSocial":  "aaaaa",
+                                        "nomeFantasia":  "aa",
+                                        "codIbge":  "6666666",
+                                        "regime":  "Simples Nacional",
+                                        "usuarioIds":  [
+                                                           17,
+                                                           19,
+                                                           23
+                                                       ],
+                                        "emailIds":  [
+
+                                                     ],
+                                        "telefoneIds":  [
+
+                                                        ],
+                                        "enderecoIds":  [
+                                                            2
+                                                        ],
+                                        "fornecedorIds":  [
+
+                                                          ]
+                                    },
+                                    {
+                                        "id":  7,
+                                        "cnpj":  "11.111.111/1122-22",
+                                        "cnae":  "111122222",
+                                        "ie":  "11112",
+                                        "razaoSocial":  "aaaaa",
+                                        "nomeFantasia":  "aa",
+                                        "codIbge":  "6666666",
+                                        "regime":  "Simples Nacional",
+                                        "usuarioIds":  [
+                                                           17,
+                                                           19,
+                                                           23
+                                                       ],
+                                        "emailIds":  [
+                                                         3
+                                                     ],
+                                        "telefoneIds":  [
+
+                                                        ],
+                                        "enderecoIds":  [
+                                                            3
+                                                        ],
+                                        "fornecedorIds":  [
+                                                              1
+                                                          ]
+                                    },
+                                    {
+                                        "id":  10,
+                                        "cnpj":  "55.555.555/5555-55",
+                                        "cnae":  "222222222",
+                                        "ie":  "22",
+                                        "razaoSocial":  "jean",
+                                        "nomeFantasia":  "kkk",
+                                        "codIbge":  "2222222",
+                                        "regime":  "Simples Nacional",
+                                        "usuarioIds":  [
+                                                           17,
+                                                           19,
+                                                           23
+                                                       ],
+                                        "emailIds":  [
+
+                                                     ],
+                                        "telefoneIds":  [
+
+                                                        ],
+                                        "enderecoIds":  [
+                                                            4
+                                                        ],
+                                        "fornecedorIds":  [
+
+                                                          ]
+                                    },
+                                    {
+                                        "id":  12,
+                                        "cnpj":  "24.444.444/4444-44",
+                                        "cnae":  "000444444",
+                                        "ie":  "11",
+                                        "razaoSocial":  "jean",
+                                        "nomeFantasia":  "aa",
+                                        "codIbge":  "3333333",
+                                        "regime":  "Simples Nacional",
+                                        "usuarioIds":  [
+                                                           17,
+                                                           19,
+                                                           23
+                                                       ],
+                                        "emailIds":  [
+
+                                                     ],
+                                        "telefoneIds":  [
+
+                                                        ],
+                                        "enderecoIds":  [
+                                                            5
+                                                        ],
+                                        "fornecedorIds":  [
+
+                                                          ]
+                                    },
+                                    {
+                                        "id":  16,
+                                        "cnpj":  "15.151.515/1515-11",
+                                        "cnae":  "002222222",
+                                        "ie":  "11111",
+                                        "razaoSocial":  "jean",
+                                        "nomeFantasia":  "teste",
+                                        "codIbge":  "2222222",
+                                        "regime":  "Simples Nacional",
+                                        "usuarioIds":  [
+                                                           16,
+                                                           19,
+                                                           20,
+                                                           23
+                                                       ],
+                                        "emailIds":  [
+
+                                                     ],
+                                        "telefoneIds":  [
+
+                                                        ],
+                                        "enderecoIds":  [
+
+                                                        ],
+                                        "fornecedorIds":  [
+                                                              3
+                                                          ]
+                                    },
+                                    {
+                                        "id":  18,
+                                        "cnpj":  "45.125.555/5555-55",
+                                        "cnae":  "222222221",
+                                        "ie":  "11212",
+                                        "razaoSocial":  "euteste",
+                                        "nomeFantasia":  "jeaneu",
+                                        "codIbge":  "4554554",
+                                        "regime":  "Simples Nacional",
+                                        "usuarioIds":  [
+                                                           16,
+                                                           19,
+                                                           23
+                                                       ],
+                                        "emailIds":  [
+                                                         5
+                                                     ],
+                                        "telefoneIds":  [
+
+                                                        ],
+                                        "enderecoIds":  [
+                                                            8
+                                                        ],
+                                        "fornecedorIds":  [
+
+                                                          ]
+                                    },
+                                    {
+                                        "id":  21,
+                                        "cnpj":  "32.322.232/3232-32",
+                                        "cnae":  "515811023",
+                                        "ie":  "215",
+                                        "razaoSocial":  "216kk",
+                                        "nomeFantasia":  "1111",
+                                        "codIbge":  "5545451",
+                                        "regime":  "Simples Nacional",
+                                        "usuarioIds":  [
+                                                           16
+                                                       ],
+                                        "emailIds":  [
+                                                         6
+                                                     ],
+                                        "telefoneIds":  [
+
+                                                        ],
+                                        "enderecoIds":  [
+                                                            11,
+                                                            12
+                                                        ],
+                                        "fornecedorIds":  [
+
+                                                          ]
+                                    },
+                                    {
+                                        "id":  22,
+                                        "cnpj":  "55.555.555/5555-00",
+                                        "cnae":  "105515515",
+                                        "ie":  "84545",
+                                        "razaoSocial":  "Jean",
+                                        "nomeFantasia":  "ssss5",
+                                        "codIbge":  "2222000",
+                                        "regime":  "Simples Nacional",
+                                        "usuarioIds":  [
+                                                           16
+                                                       ],
+                                        "emailIds":  [
+                                                         7
+                                                     ],
+                                        "telefoneIds":  [
+                                                            3
+                                                        ],
+                                        "enderecoIds":  [
+                                                            13
+                                                        ],
+                                        "fornecedorIds":  [
+
+                                                          ]
+                                    },
+                                    {
+                                        "id":  24,
+                                        "cnpj":  "10.552.255/5152-29",
+                                        "cnae":  "545154545",
+                                        "ie":  "23232321",
+                                        "razaoSocial":  "jean",
+                                        "nomeFantasia":  "teste",
+                                        "codIbge":  "5565656",
+                                        "regime":  "Simples Nacional",
+                                        "usuarioIds":  [
+                                                           16
+                                                       ],
+                                        "emailIds":  [
+                                                         8
+                                                     ],
+                                        "telefoneIds":  [
+                                                            5
+                                                        ],
+                                        "enderecoIds":  [
+                                                            14
+                                                        ],
+                                        "fornecedorIds":  [
+
+                                                          ]
+                                    }
+                                ],
+                      "Count":  10
+                  }
+              ],
+    "enderecos":  [
+                      {
+                          "value":  [
+                                        {
+                                            "id":  1,
+                                            "cep":  "55555555",
+                                            "uf":  "RJ",
+                                            "logradouro":  "55aa",
+                                            "numero":  "55",
+                                            "complemento":  "",
+                                            "lojaId":  4
+                                        },
+                                        {
+                                            "id":  2,
+                                            "cep":  "66666666",
+                                            "uf":  "RJ",
+                                            "logradouro":  "a",
+                                            "numero":  "555",
+                                            "complemento":  "",
+                                            "lojaId":  6
+                                        },
+                                        {
+                                            "id":  3,
+                                            "cep":  "66666666",
+                                            "uf":  "RJ",
+                                            "logradouro":  "a",
+                                            "numero":  "555",
+                                            "complemento":  "",
+                                            "lojaId":  7
+                                        },
+                                        {
+                                            "id":  4,
+                                            "cep":  "22222222",
+                                            "uf":  "RJ",
+                                            "logradouro":  "aaa",
+                                            "numero":  "3",
+                                            "complemento":  "",
+                                            "lojaId":  10
+                                        },
+                                        {
+                                            "id":  5,
+                                            "cep":  "22222222",
+                                            "uf":  "SP",
+                                            "logradouro":  "3333333333332",
+                                            "numero":  "2",
+                                            "complemento":  "",
+                                            "lojaId":  12
+                                        },
+                                        {
+                                            "id":  8,
+                                            "cep":  "12122221",
+                                            "uf":  "AM",
+                                            "logradouro":  "2aaa",
+                                            "numero":  "22",
+                                            "complemento":  "a",
+                                            "lojaId":  18
+                                        },
+                                        {
+                                            "id":  11,
+                                            "cep":  "21640360",
+                                            "uf":  "RJ",
+                                            "logradouro":  "Rua SebastiÃ£o Drumond",
+                                            "numero":  "2",
+                                            "complemento":  "atÃ© 900/901",
+                                            "lojaId":  21
+                                        },
+                                        {
+                                            "id":  12,
+                                            "cep":  "21640360",
+                                            "uf":  "RJ",
+                                            "logradouro":  "Rua SebastiÃ£o Drumond",
+                                            "numero":  "3",
+                                            "complemento":  "atÃ© 900/901",
+                                            "lojaId":  21
+                                        },
+                                        {
+                                            "id":  13,
+                                            "cep":  "21640360",
+                                            "uf":  "RJ",
+                                            "logradouro":  "Rua SebastiÃ£o Drumond",
+                                            "numero":  "2",
+                                            "complemento":  "atÃ© 900/901",
+                                            "lojaId":  22
+                                        },
+                                        {
+                                            "id":  14,
+                                            "cep":  "21640360",
+                                            "uf":  "RJ",
+                                            "logradouro":  "Rua SebastiÃ£o Drumond",
+                                            "numero":  "3",
+                                            "complemento":  "atÃ© 900/901",
+                                            "lojaId":  24
+                                        }
+                                    ],
+                          "Count":  10
+                      }
+                  ],
+    "telefones":  [
+                      {
+                          "value":  [
+                                        {
+                                            "id":  1,
+                                            "lojaId":  null,
+                                            "telefone":  "55522121212",
+                                            "ramal":  "55"
+                                        },
+                                        {
+                                            "id":  2,
+                                            "lojaId":  null,
+                                            "telefone":  "5631551151",
+                                            "ramal":  null
+                                        },
+                                        {
+                                            "id":  3,
+                                            "lojaId":  22,
+                                            "telefone":  "55515151515",
+                                            "ramal":  null
+                                        },
+                                        {
+                                            "id":  4,
+                                            "lojaId":  null,
+                                            "telefone":  "21989365166",
+                                            "ramal":  null
+                                        },
+                                        {
+                                            "id":  5,
+                                            "lojaId":  24,
+                                            "telefone":  "32323323232",
+                                            "ramal":  null
+                                        }
+                                    ],
+                          "Count":  5
+                      }
+                  ],
+    "emails":  [
+                   {
+                       "value":  [
+                                     {
+                                         "id":  3,
+                                         "lojaId":  7,
+                                         "email":  "jea@gmail.com"
+                                     },
+                                     {
+                                         "id":  5,
+                                         "lojaId":  18,
+                                         "email":  "jen@gmail.com"
+                                     },
+                                     {
+                                         "id":  6,
+                                         "lojaId":  21,
+                                         "email":  "jeaaaa@gmail.com"
+                                     },
+                                     {
+                                         "id":  7,
+                                         "lojaId":  22,
+                                         "email":  "JEAN@gmail.com"
+                                     },
+                                     {
+                                         "id":  8,
+                                         "lojaId":  24,
+                                         "email":  "ajean@gmail.com"
+                                     }
+                                 ],
+                       "Count":  5
+                   }
+               ]
+}
