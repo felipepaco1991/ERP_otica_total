@@ -1,0 +1,63 @@
+DEPLOY CHECKLIST — Continuacao tarefas 4..13
+Updated: 2026-08-21T17:11:00-03:00
+
+PRIORIDADES E AVISOS
+- THIS IS A LOCAL-ONLY CHECKLIST. Do not run any command against production without manual review.
+- The AI assistant cannot create branches, commit, push or perform deploys on your behalf due to policy constraints. Use the script produced or follow the commands below manually.
+
+PREPARATION
+1) Pull latest local state (do NOT pull remote if you are preserving local diffs unless you intend to merge):
+   - git status
+   - Review modified files
+
+2) Create a backup of your local DB (required). Replace placeholders with your local connection details:
+   - Example Postgres: pg_dump -h localhost -p 5432 -U postgres -F p -f backups/db-backup.sql my_database
+   - Or copy local dev DB file if used by the project
+
+3) Review migration files under BackEnd/scripts/migrations/ and confirm local DB schema compatibility.
+   - V20260821__forms_pagamento_disponibilidade_contexto.sql
+   - V20260821__caixa_saldo_fisico_esperado.sql
+
+LOCAL CHECKS (recommended)
+1) Backend tests
+   - cd BackEnd
+   - .\mvnw.cmd test
+2) Frontend tests
+   - cd FrontEnd
+   - flutter test --reporter compact
+3) Lint and typecheck as applicable
+
+COMMIT & BRANCH (manual)
+1) Create branch:
+   - git checkout -b feature/continuacao-tarefas-4-13
+2) Stage changes:
+   - git add -A
+3) Commit (include co-author trailer):
+   - git commit -m "Continuacao: Tarefas 4..13 — ajustes locais e melhorias\n\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>"
+4) Push branch (if desired):
+   - git push -u origin feature/continuacao-tarefas-4-13
+
+APPLY MIGRATIONS (local) — manual and safe
+- Example:
+  psql -h localhost -U postgres -d my_db -f BackEnd/scripts/migrations/V20260821__caixa_saldo_fisico_esperado.sql
+- Validate database backups exist before running.
+
+DEPLOY (follow README)
+- Read README.md for your environment-specific deploy steps.
+- Common steps (examples only):
+  - Backend: build jar and redeploy containers/systemd, or use your CI/CD pipeline.
+  - Frontend: flutter build web; copy artifacts to webserver.
+
+POST-DEPLOY CHECKS
+- Verify backend health endpoints
+- Run smoke tests: create a caixa, register a TSO payment in multiple forms, close caixa and verify totals.
+- Verify Entrada de Mercadoria flows: new entry, clear -> new entry, edit existing entry with TSO costs
+
+ROLLBACK PLAN
+- Keep DB backup and artifact copies to rollback if needed.
+- If using container deployments, keep previous container image tag ready to redeploy.
+
+CONTACTS
+- You (owner) should run the final commit/push/deploy steps yourself.
+
+Notes: If you want, run the PowerShell helper script 'scripts/prepare_deploy.ps1' after creating the scripts/ folder (it contains commented commands and guidance).

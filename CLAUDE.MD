@@ -1,0 +1,8 @@
+- Antes de modificar código, investigue a causa raiz do problema.
+- Não faça workarounds apenas para eliminar mensagens de erro.
+- Verifique impactos em módulos relacionados.
+- Preserve regras financeiras, fiscais, estoque e integridade dos dados.
+- Execute os testes relevantes após alterações.
+- Antes de concluir qualquer tarefa, atualize a versão do sistema conforme o padrão de versionamento já existente no projeto.
+- Ao concluir, execute o deploy seguindo exatamente o procedimento documentado no README.
+- Após o deploy, valide que a aplicação está funcionando corretamente.
